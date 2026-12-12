@@ -202,9 +202,9 @@ async function loadOsm() {
     render();
   } catch (err) {
     if (err.name === "AbortError") return;
-    console.error(err);
+    console.warn(err);
     render();
-    setStatus(`${els.status.textContent} (OpenStreetMap lookup failed; showing saved churches only.)`, true);
+    setStatus(`${els.status.textContent} Extra churches from OpenStreetMap aren't available right now.`);
   }
 }
 

@@ -36,6 +36,8 @@ Browsers only allow location access on `https://` or `http://localhost`, so test
 | [Overpass API](https://wiki.openstreetmap.org/wiki/Overpass_API) | Finding Catholic churches near a point | No |
 | [Nominatim](https://operations.osmfoundation.org/policies/nominatim/) | Address and city search | No |
 
+The app tries three public Overpass servers in turn, because any of them can be down or refuse a client (overpass-api.de bans clients it judges to be heavy users). If all fail, the app still shows the saved churches.
+
 The public OpenStreetMap services have fair-use limits (for example, Nominatim allows about 1 request per second and forbids heavy use). They are fine for development and a small site. For real traffic, switch to a commercial tile or geocoding provider (MapTiler, Stadia, Mapbox, or the Google Maps JavaScript and Places APIs). Those **do** need an API key, which should be restricted to your domain in the provider's console.
 
 ## Church data
