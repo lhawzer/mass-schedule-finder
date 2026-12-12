@@ -20,6 +20,22 @@ body { background: var(--bg); color: var(--text); display: flex; flex-direction:
 
 .site-header { padding: 1rem 1.25rem 0.75rem; background: var(--surface); border-bottom: 1px solid var(--border); }
 .site-header h1 { margin: 0; font-size: 1.4rem; color: var(--accent); }
+.title-row { display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
+.btn-donate { color: var(--accent); border-color: var(--accent); font-weight: 600; white-space: nowrap; }
+.btn-donate:hover { background: var(--accent-soft); }
+
+.donate-dialog {
+  border: 0; border-radius: 14px; padding: 1.5rem; max-width: min(380px, calc(100vw - 2rem)); text-align: center;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.25);
+}
+.donate-dialog::backdrop { background: rgba(20, 20, 30, 0.55); }
+.donate-dialog h2 { margin: 0 0 0.5rem; color: var(--accent); font-size: 1.2rem; }
+.donate-dialog p { margin: 0 0 0.75rem; color: var(--muted); }
+.donate-qr { width: 260px; max-width: 100%; height: auto; border: 1px solid var(--border); border-radius: 10px; background: #fff; }
+.donate-caption { color: var(--text) !important; }
+.donate-hint { font-size: 0.85rem; }
+.site-footer a#donate-link { color: var(--accent); font-weight: 600; text-decoration: none; }
+
 .tagline { margin: 0.2rem 0 0.8rem; color: var(--muted); }
 
 .locate { display: flex; flex-wrap: wrap; gap: 0.5rem; align-items: center; }
