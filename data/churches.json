@@ -1,0 +1,709 @@
+{
+  "_note": "SAMPLE DATA for development. Church names and locations are real, but coordinates are approximate and the Mass times are illustrative placeholders, NOT verified schedules. Always confirm with the parish before publishing.",
+  "churches": [
+    {
+      "id": "st-patricks-cathedral-nyc",
+      "name": "St. Patrick's Cathedral",
+      "address": "5th Ave, New York, NY 10022, USA",
+      "lat": 40.7585,
+      "lng": -73.976,
+      "phone": "",
+      "website": "https://saintpatrickscathedral.org",
+      "masses": [
+        {
+          "days": [
+            "Sunday"
+          ],
+          "time": "07:00",
+          "language": "English"
+        },
+        {
+          "days": [
+            "Sunday"
+          ],
+          "time": "10:15",
+          "language": "English"
+        },
+        {
+          "days": [
+            "Sunday"
+          ],
+          "time": "16:00",
+          "language": "Spanish"
+        },
+        {
+          "days": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday"
+          ],
+          "time": "07:30",
+          "language": "English"
+        },
+        {
+          "days": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday"
+          ],
+          "time": "12:00",
+          "language": "English"
+        },
+        {
+          "days": [
+            "Saturday"
+          ],
+          "time": "17:30",
+          "language": "English",
+          "note": "Vigil"
+        }
+      ]
+    },
+    {
+      "id": "st-francis-xavier-nyc",
+      "name": "Church of St. Francis Xavier",
+      "address": "46 W 16th St, New York, NY 10011, USA",
+      "lat": 40.738,
+      "lng": -73.995,
+      "phone": "",
+      "website": "",
+      "masses": [
+        {
+          "days": [
+            "Sunday"
+          ],
+          "time": "09:00",
+          "language": "English"
+        },
+        {
+          "days": [
+            "Sunday"
+          ],
+          "time": "11:00",
+          "language": "English"
+        },
+        {
+          "days": [
+            "Monday",
+            "Wednesday",
+            "Friday"
+          ],
+          "time": "08:00",
+          "language": "English"
+        },
+        {
+          "days": [
+            "Saturday"
+          ],
+          "time": "17:00",
+          "language": "English",
+          "note": "Vigil"
+        }
+      ]
+    },
+    {
+      "id": "old-st-patricks-nyc",
+      "name": "Basilica of St. Patrick's Old Cathedral",
+      "address": "263 Mulberry St, New York, NY 10012, USA",
+      "lat": 40.7237,
+      "lng": -73.9952,
+      "phone": "",
+      "website": "",
+      "masses": [
+        {
+          "days": [
+            "Sunday"
+          ],
+          "time": "09:15",
+          "language": "English"
+        },
+        {
+          "days": [
+            "Sunday"
+          ],
+          "time": "12:45",
+          "language": "Spanish"
+        },
+        {
+          "days": [
+            "Tuesday",
+            "Thursday"
+          ],
+          "time": "12:10",
+          "language": "English"
+        }
+      ]
+    },
+    {
+      "id": "holy-name-cathedral-chicago",
+      "name": "Holy Name Cathedral",
+      "address": "735 N State St, Chicago, IL 60654, USA",
+      "lat": 41.896,
+      "lng": -87.6278,
+      "phone": "",
+      "website": "",
+      "masses": [
+        {
+          "days": [
+            "Sunday"
+          ],
+          "time": "08:00",
+          "language": "English"
+        },
+        {
+          "days": [
+            "Sunday"
+          ],
+          "time": "11:00",
+          "language": "English"
+        },
+        {
+          "days": [
+            "Sunday"
+          ],
+          "time": "13:00",
+          "language": "Spanish"
+        },
+        {
+          "days": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday"
+          ],
+          "time": "07:00",
+          "language": "English"
+        },
+        {
+          "days": [
+            "Saturday"
+          ],
+          "time": "17:15",
+          "language": "English",
+          "note": "Vigil"
+        }
+      ]
+    },
+    {
+      "id": "cathedral-our-lady-angels-la",
+      "name": "Cathedral of Our Lady of the Angels",
+      "address": "555 W Temple St, Los Angeles, CA 90012, USA",
+      "lat": 34.0577,
+      "lng": -118.2456,
+      "phone": "",
+      "website": "",
+      "masses": [
+        {
+          "days": [
+            "Sunday"
+          ],
+          "time": "08:00",
+          "language": "English"
+        },
+        {
+          "days": [
+            "Sunday"
+          ],
+          "time": "10:00",
+          "language": "English"
+        },
+        {
+          "days": [
+            "Sunday"
+          ],
+          "time": "12:30",
+          "language": "Spanish"
+        },
+        {
+          "days": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday"
+          ],
+          "time": "12:10",
+          "language": "English"
+        },
+        {
+          "days": [
+            "Saturday"
+          ],
+          "time": "17:00",
+          "language": "English",
+          "note": "Vigil"
+        }
+      ]
+    },
+    {
+      "id": "st-mary-cathedral-sf",
+      "name": "Cathedral of St. Mary of the Assumption",
+      "address": "1111 Gough St, San Francisco, CA 94109, USA",
+      "lat": 37.7845,
+      "lng": -122.4256,
+      "phone": "",
+      "website": "",
+      "masses": [
+        {
+          "days": [
+            "Sunday"
+          ],
+          "time": "07:30",
+          "language": "English"
+        },
+        {
+          "days": [
+            "Sunday"
+          ],
+          "time": "11:00",
+          "language": "English"
+        },
+        {
+          "days": [
+            "Sunday"
+          ],
+          "time": "13:00",
+          "language": "Spanish"
+        },
+        {
+          "days": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday"
+          ],
+          "time": "06:45",
+          "language": "English"
+        }
+      ]
+    },
+    {
+      "id": "st-matthews-cathedral-dc",
+      "name": "Cathedral of St. Matthew the Apostle",
+      "address": "1725 Rhode Island Ave NW, Washington, DC 20036, USA",
+      "lat": 38.9066,
+      "lng": -77.0398,
+      "phone": "",
+      "website": "",
+      "masses": [
+        {
+          "days": [
+            "Sunday"
+          ],
+          "time": "08:30",
+          "language": "English"
+        },
+        {
+          "days": [
+            "Sunday"
+          ],
+          "time": "10:00",
+          "language": "English"
+        },
+        {
+          "days": [
+            "Sunday"
+          ],
+          "time": "13:00",
+          "language": "Spanish"
+        },
+        {
+          "days": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday"
+          ],
+          "time": "12:05",
+          "language": "English"
+        }
+      ]
+    },
+    {
+      "id": "manila-cathedral",
+      "name": "Manila Metropolitan Cathedral-Basilica",
+      "address": "Cabildo St, Intramuros, Manila, Philippines",
+      "lat": 14.5915,
+      "lng": 120.9734,
+      "phone": "",
+      "website": "",
+      "masses": [
+        {
+          "days": [
+            "Sunday"
+          ],
+          "time": "08:00",
+          "language": "English"
+        },
+        {
+          "days": [
+            "Sunday"
+          ],
+          "time": "10:00",
+          "language": "Filipino"
+        },
+        {
+          "days": [
+            "Sunday"
+          ],
+          "time": "18:00",
+          "language": "English"
+        },
+        {
+          "days": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday"
+          ],
+          "time": "07:30",
+          "language": "English"
+        },
+        {
+          "days": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday"
+          ],
+          "time": "12:10",
+          "language": "English"
+        }
+      ]
+    },
+    {
+      "id": "quiapo-church",
+      "name": "Minor Basilica of the Black Nazarene (Quiapo Church)",
+      "address": "910 Plaza Miranda, Quiapo, Manila, Philippines",
+      "lat": 14.5988,
+      "lng": 120.9838,
+      "phone": "",
+      "website": "",
+      "masses": [
+        {
+          "days": [
+            "Sunday"
+          ],
+          "time": "06:00",
+          "language": "Filipino"
+        },
+        {
+          "days": [
+            "Sunday"
+          ],
+          "time": "09:00",
+          "language": "Filipino"
+        },
+        {
+          "days": [
+            "Sunday"
+          ],
+          "time": "12:00",
+          "language": "English"
+        },
+        {
+          "days": [
+            "Friday"
+          ],
+          "time": "06:00",
+          "language": "Filipino"
+        },
+        {
+          "days": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Saturday"
+          ],
+          "time": "07:00",
+          "language": "Filipino"
+        }
+      ]
+    },
+    {
+      "id": "san-agustin-manila",
+      "name": "San Agustin Church",
+      "address": "General Luna St, Intramuros, Manila, Philippines",
+      "lat": 14.5888,
+      "lng": 120.9752,
+      "phone": "",
+      "website": "",
+      "masses": [
+        {
+          "days": [
+            "Sunday"
+          ],
+          "time": "08:00",
+          "language": "English"
+        },
+        {
+          "days": [
+            "Sunday"
+          ],
+          "time": "17:00",
+          "language": "Filipino"
+        },
+        {
+          "days": [
+            "Saturday"
+          ],
+          "time": "17:30",
+          "language": "English",
+          "note": "Vigil"
+        }
+      ]
+    },
+    {
+      "id": "baclaran-church",
+      "name": "National Shrine of Our Mother of Perpetual Help (Baclaran Church)",
+      "address": "Roxas Blvd, Baclaran, Parañaque, Metro Manila, Philippines",
+      "lat": 14.5336,
+      "lng": 120.9973,
+      "phone": "",
+      "website": "",
+      "masses": [
+        {
+          "days": [
+            "Sunday"
+          ],
+          "time": "06:00",
+          "language": "Filipino"
+        },
+        {
+          "days": [
+            "Sunday"
+          ],
+          "time": "10:00",
+          "language": "English"
+        },
+        {
+          "days": [
+            "Sunday"
+          ],
+          "time": "18:00",
+          "language": "Filipino"
+        },
+        {
+          "days": [
+            "Wednesday"
+          ],
+          "time": "07:00",
+          "language": "Filipino",
+          "note": "Novena Mass"
+        },
+        {
+          "days": [
+            "Wednesday"
+          ],
+          "time": "18:00",
+          "language": "English",
+          "note": "Novena Mass"
+        },
+        {
+          "days": [
+            "Monday",
+            "Tuesday",
+            "Thursday",
+            "Friday",
+            "Saturday"
+          ],
+          "time": "07:00",
+          "language": "Filipino"
+        }
+      ]
+    },
+    {
+      "id": "edsa-shrine",
+      "name": "EDSA Shrine (Our Lady of Peace)",
+      "address": "EDSA cor. Ortigas Ave, Quezon City, Metro Manila, Philippines",
+      "lat": 14.5891,
+      "lng": 121.0574,
+      "phone": "",
+      "website": "",
+      "masses": [
+        {
+          "days": [
+            "Sunday"
+          ],
+          "time": "08:00",
+          "language": "English"
+        },
+        {
+          "days": [
+            "Sunday"
+          ],
+          "time": "12:15",
+          "language": "English"
+        },
+        {
+          "days": [
+            "Sunday"
+          ],
+          "time": "17:00",
+          "language": "Filipino"
+        },
+        {
+          "days": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday"
+          ],
+          "time": "12:15",
+          "language": "English"
+        }
+      ]
+    },
+    {
+      "id": "santo-domingo-qc",
+      "name": "Santo Domingo Church",
+      "address": "Quezon Ave, Quezon City, Metro Manila, Philippines",
+      "lat": 14.6286,
+      "lng": 121.0023,
+      "phone": "",
+      "website": "",
+      "masses": [
+        {
+          "days": [
+            "Sunday"
+          ],
+          "time": "07:00",
+          "language": "Filipino"
+        },
+        {
+          "days": [
+            "Sunday"
+          ],
+          "time": "09:00",
+          "language": "English"
+        },
+        {
+          "days": [
+            "Sunday"
+          ],
+          "time": "17:00",
+          "language": "English"
+        },
+        {
+          "days": [
+            "Saturday"
+          ],
+          "time": "18:00",
+          "language": "English",
+          "note": "Vigil"
+        },
+        {
+          "days": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday"
+          ],
+          "time": "06:30",
+          "language": "English"
+        }
+      ]
+    },
+    {
+      "id": "westminster-cathedral",
+      "name": "Westminster Cathedral",
+      "address": "42 Francis St, London SW1P 1QW, UK",
+      "lat": 51.4961,
+      "lng": -0.1393,
+      "phone": "",
+      "website": "",
+      "masses": [
+        {
+          "days": [
+            "Sunday"
+          ],
+          "time": "08:00",
+          "language": "English"
+        },
+        {
+          "days": [
+            "Sunday"
+          ],
+          "time": "10:30",
+          "language": "Latin",
+          "note": "Solemn Mass"
+        },
+        {
+          "days": [
+            "Sunday"
+          ],
+          "time": "17:30",
+          "language": "English"
+        },
+        {
+          "days": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday"
+          ],
+          "time": "12:30",
+          "language": "English"
+        }
+      ]
+    },
+    {
+      "id": "st-marys-cathedral-sydney",
+      "name": "St Mary's Cathedral",
+      "address": "St Marys Rd, Sydney NSW 2000, Australia",
+      "lat": -33.8712,
+      "lng": 151.2133,
+      "phone": "",
+      "website": "",
+      "masses": [
+        {
+          "days": [
+            "Sunday"
+          ],
+          "time": "09:00",
+          "language": "English"
+        },
+        {
+          "days": [
+            "Sunday"
+          ],
+          "time": "10:30",
+          "language": "English"
+        },
+        {
+          "days": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday"
+          ],
+          "time": "13:10",
+          "language": "English"
+        },
+        {
+          "days": [
+            "Saturday"
+          ],
+          "time": "18:00",
+          "language": "English",
+          "note": "Vigil"
+        }
+      ]
+    }
+  ]
+}
