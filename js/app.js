@@ -85,12 +85,21 @@ function churchCardHtml(c) {
     : c.serviceTimesText
       ? `<p class="meta">Service times (from OpenStreetMap): ${escapeHtml(c.serviceTimesText)}</p>`
       : `<p class="meta">No Mass schedule on file yet. Check with the parish.</p>`;
+  const src = c.scheduleSource;
+  const srcUrl = safeUrl(src?.url);
+  const sourceHtml =
+    c.source === "osm" || !schedule.length
+      ? ""
+      : src
+        ? `<p class="source">Schedule from ${srcUrl ? `<a href="${escapeHtml(srcUrl)}" target="_blank" rel="noopener">${escapeHtml(src.name)}</a>` : escapeHtml(src.name)}${src.retrieved ? `, retrieved ${escapeHtml(src.retrieved)}` : ""}. Confirm with the parish.</p>`
+        : `<p class="source">Sample schedule for demonstration only.</p>`;
 
   return `
     <h2>${escapeHtml(c.name)}${c.source === "osm" ? '<span class="badge">OpenStreetMap</span>' : ""}</h2>
     <p class="meta">${escapeHtml(formatDistance(c.distanceKm))} away${c.address ? ` · ${escapeHtml(c.address)}` : ""}</p>
     ${next ? `<span class="next">Next Mass: ${escapeHtml(describeNextMass(next))}</span>` : ""}
     ${scheduleHtml}
+    ${sourceHtml}
     <div class="actions">
       <a class="btn btn-primary btn-small" target="_blank" rel="noopener"
          href="${googleMapsDirectionsUrl(c, origin)}">🧭 Directions</a>

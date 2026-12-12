@@ -1,5 +1,5 @@
 {
-  "_note": "SAMPLE DATA for development. Church names and locations are real, but coordinates are approximate and the Mass times are illustrative placeholders, NOT verified schedules. Always confirm with the parish before publishing.",
+  "_note": "Mixed data. Churches with a scheduleSource were copied from that source on the retrieved date; the source itself warns its data may be out of date, so confirm with the parish. Churches WITHOUT a scheduleSource are SAMPLE data: real churches, approximate coordinates, and illustrative placeholder Mass times.",
   "churches": [
     {
       "id": "st-patricks-cathedral-nyc",
@@ -704,6 +704,1265 @@
           "note": "Vigil"
         }
       ]
+    },
+    {
+      "id": "cdo-carmelite-monastery-1464",
+      "name": "Carmelite Monastery",
+      "address": "Seminary Hill, Camaman-an, Cagayan de Oro City, Misamis Oriental, Philippines",
+      "lat": 8.47233,
+      "lng": 124.663162,
+      "phone": "",
+      "website": "",
+      "masses": [
+        {
+          "days": [
+            "Sunday"
+          ],
+          "time": "17:30"
+        },
+        {
+          "days": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday"
+          ],
+          "time": "06:00"
+        }
+      ],
+      "scheduleSource": {
+        "name": "Mass Schedules Philippines",
+        "url": "https://www.mass-schedules.com/catholic-church/1464/carmelite-monastery.html",
+        "retrieved": "2026-12-13"
+      }
+    },
+    {
+      "id": "cdo-chair-of-st-peter-the-apostles-parish-1465",
+      "name": "Chair of St. Peter The Apostles Parish",
+      "address": "Parola, Macabalan, Cagayan de Oro City, Misamis Oriental, Philippines",
+      "lat": 8.50416,
+      "lng": 124.662468,
+      "phone": "",
+      "website": "",
+      "masses": [],
+      "scheduleSource": {
+        "name": "Mass Schedules Philippines",
+        "url": "https://www.mass-schedules.com/catholic-church/1465/chair-of-st-peter-the-apostles-parish.html",
+        "retrieved": "2026-12-13"
+      }
+    },
+    {
+      "id": "cdo-holy-cross-parish-1466",
+      "name": "Holy Cross Parish",
+      "address": "Balulang, Cagayan de Oro City, Misamis Oriental, Philippines",
+      "lat": 8.44665,
+      "lng": 124.637161,
+      "phone": "",
+      "website": "",
+      "masses": [],
+      "scheduleSource": {
+        "name": "Mass Schedules Philippines",
+        "url": "https://www.mass-schedules.com/catholic-church/1466/holy-cross-parish.html",
+        "retrieved": "2026-12-13"
+      }
+    },
+    {
+      "id": "cdo-holy-rosary-parish-3628",
+      "name": "Holy Rosary Parish",
+      "address": "Agusan, Cagayan de Oro City, Misamis Oriental, Philippines",
+      "lat": 8.489839,
+      "lng": 124.737595,
+      "phone": "",
+      "website": "",
+      "masses": [],
+      "scheduleSource": {
+        "name": "Mass Schedules Philippines",
+        "url": "https://www.mass-schedules.com/catholic-church/3628/holy-rosary-parish.html",
+        "retrieved": "2026-12-13"
+      }
+    },
+    {
+      "id": "cdo-immaculate-conception-parish-3630",
+      "name": "Immaculate Conception Parish",
+      "address": "Bulua, Cagayan de Oro City, Misamis Oriental, Philippines",
+      "lat": 8.504662,
+      "lng": 124.61692,
+      "phone": "",
+      "website": "",
+      "masses": [
+        {
+          "days": [
+            "Sunday",
+            "Monday",
+            "Thursday",
+            "Saturday"
+          ],
+          "time": "06:00"
+        },
+        {
+          "days": [
+            "Sunday"
+          ],
+          "time": "08:00"
+        },
+        {
+          "days": [
+            "Sunday"
+          ],
+          "time": "10:00"
+        },
+        {
+          "days": [
+            "Sunday"
+          ],
+          "time": "17:00"
+        },
+        {
+          "days": [
+            "Wednesday"
+          ],
+          "time": "18:00"
+        }
+      ],
+      "scheduleSource": {
+        "name": "Mass Schedules Philippines",
+        "url": "https://www.mass-schedules.com/catholic-church/3630/immaculate-conception-parish.html",
+        "retrieved": "2026-12-13"
+      }
+    },
+    {
+      "id": "cdo-immaculate-conception-parish-1392",
+      "name": "Immaculate Conception Parish",
+      "address": "Aluba Subd., Mandumol, Macasandig, Cagayan de Oro City, Misamis Oriental, Philippines",
+      "lat": 8.45693,
+      "lng": 124.646523,
+      "phone": "",
+      "website": "",
+      "masses": [
+        {
+          "days": [
+            "Sunday"
+          ],
+          "time": "07:30"
+        },
+        {
+          "days": [
+            "Sunday"
+          ],
+          "time": "10:00",
+          "language": "English"
+        },
+        {
+          "days": [
+            "Sunday",
+            "Wednesday"
+          ],
+          "time": "18:00"
+        },
+        {
+          "days": [
+            "Monday",
+            "Tuesday",
+            "Thursday",
+            "Friday",
+            "Saturday"
+          ],
+          "time": "06:00"
+        },
+        {
+          "days": [
+            "Friday"
+          ],
+          "time": "18:00",
+          "note": "First Friday only"
+        }
+      ],
+      "scheduleSource": {
+        "name": "Mass Schedules Philippines",
+        "url": "https://www.mass-schedules.com/catholic-church/1392/immaculate-conception-parish.html",
+        "retrieved": "2026-12-13"
+      }
+    },
+    {
+      "id": "cdo-jesus-nazareno-parish-1354",
+      "name": "Jesus Nazareno Parish",
+      "address": "Claro M. Recto Avenue, Cagayan de Oro City, Misamis Oriental, Philippines",
+      "lat": 8.48604,
+      "lng": 124.651741,
+      "phone": "",
+      "website": "",
+      "masses": [
+        {
+          "days": [
+            "Sunday",
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday"
+          ],
+          "time": "06:00"
+        },
+        {
+          "days": [
+            "Sunday"
+          ],
+          "time": "07:30"
+        },
+        {
+          "days": [
+            "Sunday"
+          ],
+          "time": "09:00"
+        },
+        {
+          "days": [
+            "Sunday"
+          ],
+          "time": "10:30"
+        },
+        {
+          "days": [
+            "Sunday",
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday"
+          ],
+          "time": "12:00"
+        },
+        {
+          "days": [
+            "Sunday"
+          ],
+          "time": "13:30"
+        },
+        {
+          "days": [
+            "Sunday"
+          ],
+          "time": "15:00"
+        },
+        {
+          "days": [
+            "Sunday"
+          ],
+          "time": "16:30"
+        },
+        {
+          "days": [
+            "Sunday",
+            "Wednesday",
+            "Friday"
+          ],
+          "time": "18:00"
+        },
+        {
+          "days": [
+            "Sunday"
+          ],
+          "time": "19:30"
+        },
+        {
+          "days": [
+            "Monday",
+            "Tuesday",
+            "Thursday"
+          ],
+          "time": "17:30"
+        },
+        {
+          "days": [
+            "Wednesday",
+            "Friday"
+          ],
+          "time": "17:00"
+        },
+        {
+          "days": [
+            "Saturday"
+          ],
+          "time": "17:30",
+          "note": "Anticipated Mass"
+        }
+      ],
+      "scheduleSource": {
+        "name": "Mass Schedules Philippines",
+        "url": "https://www.mass-schedules.com/catholic-church/1354/jesus-nazareno-parish.html",
+        "retrieved": "2026-12-13"
+      }
+    },
+    {
+      "id": "cdo-nuestra-senora-virgen-del-rosario-consolacion-parish-1473",
+      "name": "Nuestra Señora Virgen del Rosario Consolacion Parish",
+      "address": "Consolacion, Cagayan de Oro City, Misamis Oriental, Philippines",
+      "lat": 8.48954,
+      "lng": 124.644089,
+      "phone": "",
+      "website": "",
+      "masses": [],
+      "scheduleSource": {
+        "name": "Mass Schedules Philippines",
+        "url": "https://www.mass-schedules.com/catholic-church/1473/nuestra-senora-virgen-del-rosario-consolacion-parish.html",
+        "retrieved": "2026-12-13"
+      }
+    },
+    {
+      "id": "cdo-our-lady-of-fatima-parish-1467",
+      "name": "Our Lady of Fatima Parish",
+      "address": "Hayes Street, Barangay Camaman-an, Cagayan de Oro City, Misamis Oriental, Philippines",
+      "lat": 8.47346,
+      "lng": 124.66021,
+      "phone": "",
+      "website": "",
+      "masses": [
+        {
+          "days": [
+            "Sunday"
+          ],
+          "time": "06:00"
+        },
+        {
+          "days": [
+            "Sunday"
+          ],
+          "time": "08:00"
+        },
+        {
+          "days": [
+            "Sunday"
+          ],
+          "time": "10:00",
+          "note": "FB Live"
+        },
+        {
+          "days": [
+            "Sunday"
+          ],
+          "time": "16:00"
+        },
+        {
+          "days": [
+            "Sunday"
+          ],
+          "time": "18:00"
+        },
+        {
+          "days": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday"
+          ],
+          "time": "06:00",
+          "note": "FB Live"
+        }
+      ],
+      "scheduleSource": {
+        "name": "Mass Schedules Philippines",
+        "url": "https://www.mass-schedules.com/catholic-church/1467/our-lady-of-fatima-parish.html",
+        "retrieved": "2026-12-13"
+      }
+    },
+    {
+      "id": "cdo-our-lady-of-fatima-parish-church-3634",
+      "name": "Our Lady of Fatima Parish Church",
+      "address": "Lower Balulang, Cagayan de Oro City, Misamis Oriental, Philippines",
+      "lat": 8.443943,
+      "lng": 124.633705,
+      "phone": "",
+      "website": "",
+      "masses": [
+        {
+          "days": [
+            "Sunday",
+            "Monday",
+            "Thursday",
+            "Friday",
+            "Saturday"
+          ],
+          "time": "05:30"
+        },
+        {
+          "days": [
+            "Sunday"
+          ],
+          "time": "09:00"
+        },
+        {
+          "days": [
+            "Sunday"
+          ],
+          "time": "16:00"
+        },
+        {
+          "days": [
+            "Wednesday"
+          ],
+          "time": "18:00"
+        }
+      ],
+      "scheduleSource": {
+        "name": "Mass Schedules Philippines",
+        "url": "https://www.mass-schedules.com/catholic-church/3634/our-lady-of-fatima-parish-church.html",
+        "retrieved": "2026-12-13"
+      }
+    },
+    {
+      "id": "cdo-our-lady-of-guadalupe-shrine-3643",
+      "name": "Our Lady of Guadalupe Shrine",
+      "address": "Tablon, Cagayan de Oro City, Misamis Oriental, Philippines",
+      "lat": 8.467322,
+      "lng": 124.755348,
+      "phone": "",
+      "website": "",
+      "masses": [],
+      "scheduleSource": {
+        "name": "Mass Schedules Philippines",
+        "url": "https://www.mass-schedules.com/catholic-church/3643/our-lady-of-guadalupe-shrine.html",
+        "retrieved": "2026-12-13"
+      }
+    },
+    {
+      "id": "cdo-our-lady-of-miraculous-medal-parish-church-3637",
+      "name": "Our Lady Of Miraculous Medal Parish Church",
+      "address": "Lumbia, Cagayan de Oro City, Misamis Oriental, Philippines",
+      "lat": 8.397821,
+      "lng": 124.600243,
+      "phone": "",
+      "website": "",
+      "masses": [],
+      "scheduleSource": {
+        "name": "Mass Schedules Philippines",
+        "url": "https://www.mass-schedules.com/catholic-church/3637/our-lady-of-miraculous-medal-parish-church.html",
+        "retrieved": "2026-12-13"
+      }
+    },
+    {
+      "id": "cdo-our-lady-of-mt-carmel-parish-church-3629",
+      "name": "Our Lady of Mt. Carmel Parish Church",
+      "address": "J.V. Seriña Street, Carmen, Cagayan de Oro City, Misamis Oriental, Philippines",
+      "lat": 8.480854,
+      "lng": 124.629417,
+      "phone": "",
+      "website": "",
+      "masses": [
+        {
+          "days": [
+            "Sunday"
+          ],
+          "time": "05:00"
+        },
+        {
+          "days": [
+            "Sunday"
+          ],
+          "time": "07:30"
+        },
+        {
+          "days": [
+            "Sunday"
+          ],
+          "time": "11:00"
+        },
+        {
+          "days": [
+            "Sunday"
+          ],
+          "time": "17:00"
+        }
+      ],
+      "scheduleSource": {
+        "name": "Mass Schedules Philippines",
+        "url": "https://www.mass-schedules.com/catholic-church/3629/our-lady-of-mt-carmel-parish-church.html",
+        "retrieved": "2026-12-13"
+      }
+    },
+    {
+      "id": "cdo-our-lady-of-the-angels-chapel-3669",
+      "name": "Our Lady of the Angels Chapel",
+      "address": "San Isidro Village, Kauswagan, Cagayan de Oro City, Misamis Oriental, Philippines",
+      "lat": 8.498542,
+      "lng": 124.638298,
+      "phone": "",
+      "website": "",
+      "masses": [
+        {
+          "days": [
+            "Sunday"
+          ],
+          "time": "09:00"
+        },
+        {
+          "days": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday"
+          ],
+          "time": "06:45"
+        }
+      ],
+      "scheduleSource": {
+        "name": "Mass Schedules Philippines",
+        "url": "https://www.mass-schedules.com/catholic-church/3669/our-lady-of-the-angels-chapel.html",
+        "retrieved": "2026-12-13"
+      }
+    },
+    {
+      "id": "cdo-sacred-heart-of-jesus-chaplaincy-3639",
+      "name": "Sacred Heart of Jesus Chaplaincy",
+      "address": "Zone 2, Canitoan, Cagayan de Oro City, Misamis Oriental, Philippines",
+      "lat": 8.473043,
+      "lng": 124.594307,
+      "phone": "",
+      "website": "",
+      "masses": [],
+      "scheduleSource": {
+        "name": "Mass Schedules Philippines",
+        "url": "https://www.mass-schedules.com/catholic-church/3639/sacred-heart-of-jesus-chaplaincy.html",
+        "retrieved": "2026-12-13"
+      }
+    },
+    {
+      "id": "cdo-sacred-heart-of-jesus-parish-3635",
+      "name": "Sacred Heart of Jesus Parish",
+      "address": "Reyes Village Subd., Bugo, Cagayan de Oro City, Misamis Oriental, Philippines",
+      "lat": 8.507063,
+      "lng": 124.757309,
+      "phone": "",
+      "website": "",
+      "masses": [
+        {
+          "days": [
+            "Sunday",
+            "Monday",
+            "Tuesday",
+            "Thursday",
+            "Friday"
+          ],
+          "time": "06:00"
+        },
+        {
+          "days": [
+            "Sunday"
+          ],
+          "time": "08:00"
+        },
+        {
+          "days": [
+            "Sunday"
+          ],
+          "time": "10:00"
+        },
+        {
+          "days": [
+            "Sunday"
+          ],
+          "time": "17:00"
+        },
+        {
+          "days": [
+            "Wednesday"
+          ],
+          "time": "17:30"
+        },
+        {
+          "days": [
+            "Saturday"
+          ],
+          "time": "17:30",
+          "note": "Anticipated Mass"
+        }
+      ],
+      "scheduleSource": {
+        "name": "Mass Schedules Philippines",
+        "url": "https://www.mass-schedules.com/catholic-church/3635/sacred-heart-of-jesus-parish.html",
+        "retrieved": "2026-12-13"
+      }
+    },
+    {
+      "id": "cdo-saint-ignatius-de-loyola-parish-3640",
+      "name": "Saint Ignatius de Loyola Parish",
+      "address": "Camp Evangelista, Patag, Cagayan de Oro City, Misamis Oriental, Philippines",
+      "lat": 8.489983,
+      "lng": 124.621803,
+      "phone": "",
+      "website": "",
+      "masses": [
+        {
+          "days": [
+            "Sunday"
+          ],
+          "time": "06:30",
+          "language": "Cebuano"
+        },
+        {
+          "days": [
+            "Sunday"
+          ],
+          "time": "08:00",
+          "language": "English"
+        },
+        {
+          "days": [
+            "Sunday"
+          ],
+          "time": "17:00",
+          "language": "Tagalog"
+        },
+        {
+          "days": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday"
+          ],
+          "time": "06:30"
+        }
+      ],
+      "scheduleSource": {
+        "name": "Mass Schedules Philippines",
+        "url": "https://www.mass-schedules.com/catholic-church/3640/saint-ignatius-de-loyola-parish.html",
+        "retrieved": "2026-12-13"
+      }
+    },
+    {
+      "id": "cdo-saint-joseph-the-worker-parish-3632",
+      "name": "Saint Joseph the Worker Parish",
+      "address": "P.N. Roa Subd., Calaanan, Canitoan, Cagayan de Oro City, Misamis Oriental, Philippines",
+      "lat": 8.46283,
+      "lng": 124.605164,
+      "phone": "",
+      "website": "",
+      "masses": [],
+      "scheduleSource": {
+        "name": "Mass Schedules Philippines",
+        "url": "https://www.mass-schedules.com/catholic-church/3632/saint-joseph-the-worker-parish.html",
+        "retrieved": "2026-12-13"
+      }
+    },
+    {
+      "id": "cdo-san-antonio-de-padua-parish-1469",
+      "name": "San Antonio de Padua Parish",
+      "address": "12th St., Nazareth, Cagayan de Oro City, Misamis Oriental, Philippines",
+      "lat": 8.47051,
+      "lng": 124.650192,
+      "phone": "",
+      "website": "",
+      "masses": [],
+      "scheduleSource": {
+        "name": "Mass Schedules Philippines",
+        "url": "https://www.mass-schedules.com/catholic-church/1469/san-antonio-de-padua-parish.html",
+        "retrieved": "2026-12-13"
+      }
+    },
+    {
+      "id": "cdo-san-guillermo-de-maleval-parish-1474",
+      "name": "San Guillermo de Maleval Parish",
+      "address": "Iponan, Cagayan de Oro City, Misamis Oriental, Philippines",
+      "lat": 8.4959,
+      "lng": 124.603378,
+      "phone": "",
+      "website": "",
+      "masses": [],
+      "scheduleSource": {
+        "name": "Mass Schedules Philippines",
+        "url": "https://www.mass-schedules.com/catholic-church/1474/san-guillermo-de-maleval-parish.html",
+        "retrieved": "2026-12-13"
+      }
+    },
+    {
+      "id": "cdo-san-isidro-labrador-parish-3636",
+      "name": "San Isidro Labrador Parish",
+      "address": "Gusa, Cagayan de Oro City, Misamis Oriental, Philippines",
+      "lat": 8.47481,
+      "lng": 124.681908,
+      "phone": "",
+      "website": "",
+      "masses": [
+        {
+          "days": [
+            "Sunday",
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday"
+          ],
+          "time": "06:00"
+        },
+        {
+          "days": [
+            "Sunday"
+          ],
+          "time": "08:00"
+        },
+        {
+          "days": [
+            "Sunday"
+          ],
+          "time": "11:00",
+          "language": "English"
+        },
+        {
+          "days": [
+            "Sunday"
+          ],
+          "time": "15:00",
+          "note": "Children's Mass"
+        },
+        {
+          "days": [
+            "Sunday"
+          ],
+          "time": "17:00"
+        },
+        {
+          "days": [
+            "Friday"
+          ],
+          "time": "21:00",
+          "note": "First Friday only"
+        }
+      ],
+      "scheduleSource": {
+        "name": "Mass Schedules Philippines",
+        "url": "https://www.mass-schedules.com/catholic-church/3636/san-isidro-labrador-parish.html",
+        "retrieved": "2026-12-13"
+      }
+    },
+    {
+      "id": "cdo-san-isidro-labrador-parish-eco-church-1481",
+      "name": "San Isidro Labrador Parish (Eco Church)",
+      "address": "Eagle Corner Harpy St., Kauswagan, Cagayan de Oro City, Misamis Oriental, Philippines",
+      "lat": 8.49776,
+      "lng": 124.640678,
+      "phone": "",
+      "website": "",
+      "masses": [
+        {
+          "days": [
+            "Sunday",
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday"
+          ],
+          "time": "06:00"
+        },
+        {
+          "days": [
+            "Sunday"
+          ],
+          "time": "08:00"
+        },
+        {
+          "days": [
+            "Sunday"
+          ],
+          "time": "11:00"
+        },
+        {
+          "days": [
+            "Sunday"
+          ],
+          "time": "18:00"
+        }
+      ],
+      "scheduleSource": {
+        "name": "Mass Schedules Philippines",
+        "url": "https://www.mass-schedules.com/catholic-church/1481/san-isidro-labrador-parish-eco-church.html",
+        "retrieved": "2026-12-13"
+      }
+    },
+    {
+      "id": "cdo-san-lorenzo-ruiz-parish-3633",
+      "name": "San Lorenzo Ruiz Parish",
+      "address": "Mega Heights Subdivision, Phase III, Gusa, Cagayan de Oro City, Misamis Oriental, Philippines",
+      "lat": 8.468262,
+      "lng": 124.675117,
+      "phone": "",
+      "website": "",
+      "masses": [
+        {
+          "days": [
+            "Sunday"
+          ],
+          "time": "09:30"
+        },
+        {
+          "days": [
+            "Sunday"
+          ],
+          "time": "17:30"
+        },
+        {
+          "days": [
+            "Wednesday"
+          ],
+          "time": "18:00"
+        }
+      ],
+      "scheduleSource": {
+        "name": "Mass Schedules Philippines",
+        "url": "https://www.mass-schedules.com/catholic-church/3633/san-lorenzo-ruiz-parish.html",
+        "retrieved": "2026-12-13"
+      }
+    },
+    {
+      "id": "cdo-san-nicolas-de-tolentino-parish-3641",
+      "name": "San Nicolas De Tolentino Parish",
+      "address": "Puntod, Cagayan de Oro City, Misamis Oriental, Philippines",
+      "lat": 8.496493,
+      "lng": 124.655487,
+      "phone": "",
+      "website": "",
+      "masses": [],
+      "scheduleSource": {
+        "name": "Mass Schedules Philippines",
+        "url": "https://www.mass-schedules.com/catholic-church/3641/san-nicolas-de-tolentino-parish.html",
+        "retrieved": "2026-12-13"
+      }
+    },
+    {
+      "id": "cdo-san-vicente-ferrer-parish-3638",
+      "name": "San Vicente Ferrer Parish",
+      "address": "Cugman, Cagayan de Oro City, Misamis Oriental, Philippines",
+      "lat": 8.471796,
+      "lng": 124.699074,
+      "phone": "",
+      "website": "",
+      "masses": [
+        {
+          "days": [
+            "Sunday",
+            "Monday",
+            "Wednesday",
+            "Friday",
+            "Saturday"
+          ],
+          "time": "06:00"
+        },
+        {
+          "days": [
+            "Sunday"
+          ],
+          "time": "08:30"
+        },
+        {
+          "days": [
+            "Sunday"
+          ],
+          "time": "17:00"
+        }
+      ],
+      "scheduleSource": {
+        "name": "Mass Schedules Philippines",
+        "url": "https://www.mass-schedules.com/catholic-church/3638/san-vicente-ferrer-parish.html",
+        "retrieved": "2026-12-13"
+      }
+    },
+    {
+      "id": "cdo-santo-nino-de-oro-parish-3642",
+      "name": "Santo Niño de Oro Parish",
+      "address": "Brgy 31, Pres. Garcia St., Sto. Niño, Cogon, Cagayan de Oro City, Misamis Oriental, Philippines",
+      "lat": 8.479675,
+      "lng": 124.654488,
+      "phone": "",
+      "website": "",
+      "masses": [
+        {
+          "days": [
+            "Sunday"
+          ],
+          "time": "08:00"
+        },
+        {
+          "days": [
+            "Sunday"
+          ],
+          "time": "17:00"
+        },
+        {
+          "days": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday"
+          ],
+          "time": "06:00"
+        }
+      ],
+      "scheduleSource": {
+        "name": "Mass Schedules Philippines",
+        "url": "https://www.mass-schedules.com/catholic-church/3642/santo-nino-de-oro-parish.html",
+        "retrieved": "2026-12-13"
+      }
+    },
+    {
+      "id": "cdo-santuario-eucaristico-sacred-heart-parish-1468",
+      "name": "Santuario Eucaristico - Sacred Heart Parish",
+      "address": "Rodolfo N. Pelaez Blvd, Cagayan de Oro City, Misamis Oriental, Philippines",
+      "lat": 8.48835,
+      "lng": 124.639053,
+      "phone": "",
+      "website": "",
+      "masses": [
+        {
+          "days": [
+            "Sunday",
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday"
+          ],
+          "time": "06:00",
+          "language": "Cebuano"
+        },
+        {
+          "days": [
+            "Sunday"
+          ],
+          "time": "07:30",
+          "language": "Cebuano"
+        },
+        {
+          "days": [
+            "Sunday"
+          ],
+          "time": "09:00",
+          "language": "English"
+        },
+        {
+          "days": [
+            "Sunday"
+          ],
+          "time": "11:00",
+          "language": "English"
+        },
+        {
+          "days": [
+            "Sunday"
+          ],
+          "time": "16:30",
+          "language": "English"
+        },
+        {
+          "days": [
+            "Sunday",
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday"
+          ],
+          "time": "18:00",
+          "language": "English"
+        },
+        {
+          "days": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday"
+          ],
+          "time": "12:15",
+          "language": "English"
+        },
+        {
+          "days": [
+            "Saturday"
+          ],
+          "time": "18:00",
+          "note": "Anticipated Mass"
+        }
+      ],
+      "scheduleSource": {
+        "name": "Mass Schedules Philippines",
+        "url": "https://www.mass-schedules.com/catholic-church/1468/santuario-eucaristico-sacred-heart-parish.html",
+        "retrieved": "2026-12-13"
+      }
+    },
+    {
+      "id": "cdo-st-augustine-metropolitan-cathedral-684",
+      "name": "St. Augustine Metropolitan Cathedral",
+      "address": "Barangay 1, Cagayan de Oro City, Misamis Oriental, Philippines",
+      "lat": 8.47517,
+      "lng": 124.641472,
+      "phone": "",
+      "website": "",
+      "masses": [
+        {
+          "days": [
+            "Sunday"
+          ],
+          "time": "04:15"
+        },
+        {
+          "days": [
+            "Sunday"
+          ],
+          "time": "05:30"
+        },
+        {
+          "days": [
+            "Sunday"
+          ],
+          "time": "06:45"
+        },
+        {
+          "days": [
+            "Sunday"
+          ],
+          "time": "08:00"
+        },
+        {
+          "days": [
+            "Sunday"
+          ],
+          "time": "09:15"
+        },
+        {
+          "days": [
+            "Sunday"
+          ],
+          "time": "10:30"
+        },
+        {
+          "days": [
+            "Sunday",
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday"
+          ],
+          "time": "12:00",
+          "language": "English"
+        },
+        {
+          "days": [
+            "Sunday"
+          ],
+          "time": "15:00"
+        },
+        {
+          "days": [
+            "Sunday"
+          ],
+          "time": "16:15"
+        },
+        {
+          "days": [
+            "Sunday"
+          ],
+          "time": "17:30"
+        },
+        {
+          "days": [
+            "Sunday"
+          ],
+          "time": "18:45"
+        },
+        {
+          "days": [
+            "Sunday"
+          ],
+          "time": "20:00"
+        },
+        {
+          "days": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday"
+          ],
+          "time": "05:45"
+        },
+        {
+          "days": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday"
+          ],
+          "time": "17:30",
+          "language": "English"
+        },
+        {
+          "days": [
+            "Saturday"
+          ],
+          "time": "17:30",
+          "note": "Anticipated Mass"
+        },
+        {
+          "days": [
+            "Saturday"
+          ],
+          "time": "18:45",
+          "note": "Anticipated Mass"
+        }
+      ],
+      "scheduleSource": {
+        "name": "Mass Schedules Philippines",
+        "url": "https://www.mass-schedules.com/catholic-church/684/st-augustine-metropolitan-cathedral.html",
+        "retrieved": "2026-12-13"
+      }
+    },
+    {
+      "id": "cdo-st-francis-xavier-parish-1460",
+      "name": "St. Francis Xavier Parish",
+      "address": "Pueblo de Oro, Upper Carmen, Cagayan de Oro City, Misamis Oriental, Philippines",
+      "lat": 8.45542,
+      "lng": 124.618538,
+      "phone": "",
+      "website": "",
+      "masses": [
+        {
+          "days": [
+            "Sunday"
+          ],
+          "time": "06:00",
+          "language": "Cebuano"
+        },
+        {
+          "days": [
+            "Sunday"
+          ],
+          "time": "08:30",
+          "language": "English"
+        },
+        {
+          "days": [
+            "Sunday"
+          ],
+          "time": "11:00",
+          "language": "English"
+        },
+        {
+          "days": [
+            "Sunday"
+          ],
+          "time": "16:00",
+          "language": "Cebuano"
+        },
+        {
+          "days": [
+            "Sunday"
+          ],
+          "time": "18:00",
+          "language": "English"
+        },
+        {
+          "days": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday"
+          ],
+          "time": "06:00",
+          "language": "English"
+        },
+        {
+          "days": [
+            "Wednesday",
+            "Friday"
+          ],
+          "time": "12:00",
+          "language": "English"
+        },
+        {
+          "days": [
+            "Saturday"
+          ],
+          "time": "18:00",
+          "language": "English",
+          "note": "Anticipated Mass"
+        }
+      ],
+      "scheduleSource": {
+        "name": "Mass Schedules Philippines",
+        "url": "https://www.mass-schedules.com/catholic-church/1460/st-francis-xavier-parish.html",
+        "retrieved": "2026-12-13"
+      }
+    },
+    {
+      "id": "cdo-st-john-marie-vianney-parish-3631",
+      "name": "St. John Marie Vianney Parish",
+      "address": "Xavier Heights, Cagayan de Oro City, Misamis Oriental, Philippines",
+      "lat": 8.437225,
+      "lng": 124.624329,
+      "phone": "",
+      "website": "",
+      "masses": [
+        {
+          "days": [
+            "Sunday"
+          ],
+          "time": "06:15"
+        },
+        {
+          "days": [
+            "Sunday"
+          ],
+          "time": "10:00",
+          "note": "FB Live"
+        },
+        {
+          "days": [
+            "Sunday"
+          ],
+          "time": "16:00"
+        },
+        {
+          "days": [
+            "Monday",
+            "Thursday",
+            "Friday",
+            "Saturday"
+          ],
+          "time": "05:30"
+        },
+        {
+          "days": [
+            "Wednesday"
+          ],
+          "time": "19:00"
+        }
+      ],
+      "scheduleSource": {
+        "name": "Mass Schedules Philippines",
+        "url": "https://www.mass-schedules.com/catholic-church/3631/st-john-marie-vianney-parish.html",
+        "retrieved": "2026-12-13"
+      }
     }
   ]
 }

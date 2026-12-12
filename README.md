@@ -10,7 +10,7 @@ A small web app that finds the nearest Catholic churches, shows their Mass times
 - **Map**: every result is pinned on an OpenStreetMap map. Clicking a card zooms to its pin, and clicking a pin highlights its card.
 - **Google Maps**: "View in Google Maps" opens the church, and "Directions" opens turn-by-turn directions from your location (the Google Maps app opens on phones).
 - **Live church lookup**: churches that aren't in the seed data are pulled from OpenStreetMap, so the map works anywhere. Those have no structured Mass times; any `service_times` text OpenStreetMap has is shown as-is.
-- Deep links: `?lat=14.5995&lng=120.9842` or `?q=Manila`.
+- Deep links: `?lat=8.4822&lng=124.6472` or `?q=Cagayan de Oro`.
 
 ## Getting started
 
@@ -61,8 +61,12 @@ Seed data lives in [`data/churches.json`](data/churches.json):
 - `time` is 24-hour `HH:MM`, in the church's local time.
 - `days` uses English day names, `Sunday` to `Saturday`.
 - `language` and `note` are optional.
+- `scheduleSource` (optional) records where a schedule came from: `{ "name", "url", "retrieved" }`. The app shows it as a link under the schedule.
 
-> ⚠️ **The seed Mass times are placeholders.** The churches are real, but the coordinates are approximate and the schedules are illustrative, not verified. Confirm each schedule with the parish before publishing.
+### What's in the seed file
+
+- **Cagayan de Oro City (30 churches)**: schedules and map pins were copied from [Mass Schedules Philippines](https://www.mass-schedules.com/catholic-churches/1716/cagayan-de-oro-city.html) on 2026-12-13. 19 of the 30 have a schedule there; the other 11 are listed with no times. That site says its data may be out of date and that it isn't connected to the churches, so confirm times with each parish. Ask the site owner before publishing their data in a public app.
+- **Other cities (15 churches: Metro Manila, US, London, Sydney)**: ⚠️ **sample data**. The churches are real but coordinates are approximate and the Mass times are illustrative placeholders. These entries have no `scheduleSource`, and the app labels them "Sample schedule".
 
 `npm test` validates the seed file (unique ids, valid coordinates, `HH:MM` times).
 

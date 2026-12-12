@@ -73,7 +73,8 @@ export function nextMass(church, now = new Date()) {
 export function describeNextMass(next) {
   if (!next) return "Schedule not available";
   const when = next.daysAhead === 0 ? "Today" : next.daysAhead === 1 ? "Tomorrow" : next.day;
-  return `${when} at ${formatTime(next.time)}${next.language ? ` (${next.language})` : ""}`;
+  const extras = [next.language, next.note].filter(Boolean).join(", ");
+  return `${when} at ${formatTime(next.time)}${extras ? ` (${extras})` : ""}`;
 }
 
 /** Group a church's masses by day for display: [{ day, masses: [...] }] in Sunday..Saturday order. */

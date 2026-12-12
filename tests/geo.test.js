@@ -123,3 +123,18 @@ test("seed data is well formed", () => {
     }
   }
 });
+
+test("describeNextMass includes the note", () => {
+  const c = { masses: [{ days: ["Friday"], time: "18:00", note: "First Friday only" }] };
+  const thursday = new Date(2026, 11, 17, 9, 0);
+  assert.equal(describeNextMass(nextMass(c, thursday)), "Tomorrow at 6:00 PM (First Friday only)");
+});
+
+test("sourced schedules carry a source URL", () => {
+  const { churches } = JSON.parse(readFileSync(new URL("../data/churches.json", import.meta.url)));
+  for (const c of churches.filter((c) => c.scheduleSource)) {
+    assert.match(c.scheduleSource.url, /^https:\/\//, `${c.id} source url`);
+    assert.ok(c.scheduleSource.name && c.scheduleSource.retrieved, `${c.id} source fields`);
+  }
+  assert.ok(churches.filter((c) => c.id.startsWith("cdo-")).length >= 30);
+});
