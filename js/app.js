@@ -256,6 +256,19 @@ els.osmToggle.addEventListener("change", () => (els.osmToggle.checked && !state.
 els.day.addEventListener("change", render);
 els.language.addEventListener("change", render);
 
+// ---------- Donate ----------
+const donateDialog = $("#donate-dialog");
+function openDonate(e) {
+  e?.preventDefault();
+  if (typeof donateDialog.showModal === "function") donateDialog.showModal();
+  else donateDialog.setAttribute("open", "");
+}
+$("#donate-btn").addEventListener("click", openDonate);
+$("#donate-link").addEventListener("click", openDonate);
+donateDialog.addEventListener("click", (e) => {
+  if (e.target === donateDialog) donateDialog.close(); // click on the backdrop
+});
+
 // ---------- Boot ----------
 async function init() {
   try {

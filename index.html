@@ -11,7 +11,10 @@
 </head>
 <body>
   <header class="site-header">
-    <h1>✝ Mass Schedule Finder</h1>
+    <div class="title-row">
+      <h1>✝ Mass Schedule Finder</h1>
+      <button id="donate-btn" class="btn btn-donate" type="button">♥ Donate</button>
+    </div>
     <p class="tagline">Find the nearest Catholic church and its Mass times.</p>
 
     <div class="locate">
@@ -58,9 +61,23 @@
   </main>
 
   <footer class="site-footer">
+    <a href="#" id="donate-link">♥ Support this app</a> ·
     Mass times can change. Please confirm with the parish before you go.
     Map data © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors.
   </footer>
+
+  <dialog id="donate-dialog" class="donate-dialog" aria-labelledby="donate-title">
+    <h2 id="donate-title">Support Mass Schedule Finder</h2>
+    <p>This app is free. If it helped you find a Mass, a small donation keeps it running and the schedules up to date. Thank you and God bless!</p>
+    <!-- To change the QR code, replace images/donate-qr.png and edit the caption below. -->
+    <img class="donate-qr" src="images/donate-qr.png" alt="Donation QR code" width="260" height="260" />
+    <p class="donate-caption">
+      <strong id="donate-method">GCash</strong><br />
+      <span id="donate-name">Account name</span>
+    </p>
+    <p class="donate-hint">Open your e-wallet or banking app and scan the code. On a phone, take a screenshot and upload it from the app's QR scanner.</p>
+    <form method="dialog"><button class="btn btn-primary" type="submit">Close</button></form>
+  </dialog>
 
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
           integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
