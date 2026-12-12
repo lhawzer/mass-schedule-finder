@@ -138,3 +138,27 @@ test("sourced schedules carry a source URL", () => {
   }
   assert.ok(churches.filter((c) => c.id.startsWith("cdo-")).length >= 30);
 });
+
+test("Overpass replies: data, error JSON, HTML error page, and server fallback", async () => {
+  const { parseOverpassResponse, fetchNearbyFromOsm } = await import("../js/osm.js");
+  assert.equal(parseOverpassResponse('{"elements":[{"type":"node","id":1,"lat":1,"lon":2,"tags":{}}]}').length, 1);
+  assert.throws(() => parseOverpassResponse('{"error":"banned"}'), /banned/);
+  assert.throws(() => parseOverpassResponse("<?xml version='1.0'?><html>runtime error</html>"), /non-JSON/);
+
+  const realFetch = globalThis.fetch;
+  const calls = [];
+  globalThis.fetch = async (url) => {
+    calls.push(url);
+    if (url.includes("bad")) return new Response('{"error":"banned"}', { status: 200 });
+    return new Response('{"elements":[{"type":"node","id":7,"lat":8.48,"lon":124.64,"tags":{"name":"X"}}]}');
+  };
+  try {
+    const got = await fetchNearbyFromOsm({ lat: 8.48, lng: 124.64 }, 5, { urls: ["https://bad.example/api", "https://good.example/api"] });
+    assert.deepEqual(got.map((c) => c.name), ["X"]);
+    assert.equal(calls.length, 2);
+    globalThis.fetch = async () => new Response("<html>oops</html>");
+    await assert.rejects(fetchNearbyFromOsm({ lat: 0, lng: 0 }, 1, { urls: ["https://a.example/x"] }), /every server/);
+  } finally {
+    globalThis.fetch = realFetch;
+  }
+});

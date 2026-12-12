@@ -4,7 +4,13 @@
 
 import { distanceKm } from "./geo.js";
 
-const OVERPASS_URL = "https://overpass-api.de/api/interpreter";
+// Public Overpass servers, tried in order. Any of them can be down, overloaded
+// or refuse a client, so a failure on one moves on to the next.
+export const OVERPASS_URLS = [
+  "https://overpass-api.de/api/interpreter",
+  "https://overpass.private.coffee/api/interpreter",
+  "https://overpass.kumi.systems/api/interpreter",
+];
 const NOMINATIM_URL = "https://nominatim.openstreetmap.org/search";
 
 /** Builds the Overpass QL query for Catholic places of worship around a point. */
@@ -39,15 +45,32 @@ export function fromOverpassElement(el) {
   };
 }
 
-export async function fetchNearbyFromOsm(origin, radiusKm, { signal } = {}) {
-  const res = await fetch(OVERPASS_URL, {
-    method: "POST",
-    body: new URLSearchParams({ data: buildOverpassQuery(origin, radiusKm * 1000) }),
-    signal,
-  });
-  if (!res.ok) throw new Error(`OpenStreetMap lookup failed (${res.status})`);
-  const json = await res.json();
+/** Parses an Overpass reply. Throws when the server answered with an error instead of data. */
+export function parseOverpassResponse(text) {
+  let json;
+  try {
+    json = JSON.parse(text);
+  } catch {
+    throw new Error("Overpass returned a non-JSON reply (usually a server error page)");
+  }
+  if (!Array.isArray(json.elements)) throw new Error(json.error || json.remark || "Overpass reply has no data");
   return json.elements.map(fromOverpassElement).filter((c) => c.lat != null && c.lng != null);
+}
+
+export async function fetchNearbyFromOsm(origin, radiusKm, { signal, urls = OVERPASS_URLS } = {}) {
+  const body = new URLSearchParams({ data: buildOverpassQuery(origin, radiusKm * 1000) });
+  const errors = [];
+  for (const url of urls) {
+    try {
+      const res = await fetch(url, { method: "POST", body, signal });
+      if (!res.ok) throw new Error(`HTTP ${res.status}`);
+      return parseOverpassResponse(await res.text());
+    } catch (err) {
+      if (err.name === "AbortError") throw err;
+      errors.push(`${new URL(url).host}: ${err.message}`);
+    }
+  }
+  throw new Error(`OpenStreetMap lookup failed on every server. ${errors.join("; ")}`);
 }
 
 /**
